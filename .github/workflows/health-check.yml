@@ -13,7 +13,7 @@ on:
 
 jobs:
   health-check:
-    runs-on: [self-hosted, generic]
+    runs-on: lab
     if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
     env:
       ARIA_AUTOMATION_USERNAME: ${{ vars.ARIA_AUTOMATION_USERNAME }}
